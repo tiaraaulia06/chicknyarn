@@ -1,0 +1,306 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pricelist — Chick &amp; Yarn Bali</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'chocolate-kisses': '#45151B',
+        'mauvelous': '#EA9DAE',
+        'caramel': '#FBDE9C',
+        'royal-orange': '#F99256',
+        'bittersweet-shimmer': '#C74E51',
+        'success': '#2E6B47',
+        'on-success': '#FFFFFF',
+        'light-primary': '#45151B',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#EA9DAE',
+        'light-on-primary-container': '#380B12',
+        'light-secondary': '#871E26',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FBDE9C',
+        'light-on-secondary-container': '#3E2E00',
+        'light-tertiary': '#F99256',
+        'light-on-tertiary': '#331200',
+        'light-tertiary-container': '#FFDBCA',
+        'light-on-tertiary-container': '#542100',
+        'light-surface': '#FFFBFF',
+        'light-surface-container-low': '#FBEEED',
+        'light-surface-container': '#FFECEE',
+        'light-surface-container-high': '#FFEFD1',
+        'light-on-surface': '#45151B',
+        'light-on-surface-variant': '#6E363B',
+        'light-outline': '#A76469',
+        'light-outline-variant': '#FFD9E0',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Fuzzy Bubbles"', 'sans-serif'],
+        'headline': ['"Fuzzy Bubbles"', 'sans-serif'],
+        'title': ['"Capriola"', 'sans-serif'],
+        'body': ['"Capriola"', 'sans-serif'],
+        'label': ['"Capriola"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md': ['44px', { lineHeight: '52px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Capriola&amp;family=Fuzzy+Bubbles:wght@400;700&amp;family=Source+Code+Pro:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col" data-stitch-vh="min-h-screen===min-h-screen">
+
+    <!-- Shared Header -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-6xl mx-auto px-gutter-lg py-4 flex items-center justify-between gap-4">
+        <a href="index.html" class="flex items-center gap-3 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary rounded-md">
+          <span class="w-10 h-10 rounded-full bg-light-primary-container border border-light-outline-variant flex items-center justify-center shrink-0">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <circle cx="12" cy="12" r="9" fill="#FBDE9C" stroke="#45151B" stroke-width="1.8"></circle>
+              <path d="M5.5 9.5C9.5 7.5 14.5 7.5 18.5 9.5" stroke="#45151B" stroke-width="1.5" stroke-linecap="round"></path>
+              <path d="M4.5 13C9 11 15 11 19.5 13" stroke="#C74E51" stroke-width="1.5" stroke-linecap="round"></path>
+              <path d="M6.5 16.5C10 15 14 15 17.5 16.5" stroke="#45151B" stroke-width="1.5" stroke-linecap="round"></path>
+              <path d="M16 4L20 20" stroke="#45151B" stroke-width="1.8" stroke-linecap="round"></path>
+            </svg>
+          </span>
+          <span class="flex flex-col">
+            <span class="font-headline text-headline-sm text-light-on-surface leading-none" data-design-text-token="headline-sm">Chick &amp; Yarn</span>
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Bali Handmade Crochet</span>
+          </span>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-2">
+          <a href="index.html" class="rounded-full text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface px-4 py-2 font-label text-label-lg transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Home</span>
+          </a>
+          <a href="pricelist.html" aria-current="page" class="rounded-full bg-light-primary-container text-light-on-primary-container px-4 py-2 font-label text-label-lg transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Pricelist</span>
+          </a>
+          <a href="contact.html" class="rounded-full text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface px-4 py-2 font-label text-label-lg transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Contact Us</span>
+          </a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <a href="https://wa.me/6285172320058?text=Hi%20Chick%20%26%20Yarn!%20I%27d%20love%20to%20order%20a%20handmade%20crochet%20piece." target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-2 rounded-full bg-light-primary text-light-on-primary px-gutter-lg py-2.5 font-label text-label-lg transition-transform duration-state-change ease-state-change hover:scale-[1.02] active:scale-[0.98]">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+            <span class="hidden sm:inline" data-design-text-token="label-lg">Order via WhatsApp</span><span class="sm:hidden" data-design-text-token="label-lg">Order WA</span>
+          </a>
+        </div>
+      </div>
+    
+      <nav aria-label="Mobile navigation" class="md:hidden px-gutter-md pb-2.5">
+        <div class="grid grid-cols-3 gap-1.5 bg-light-surface-container-low p-1 rounded-full border border-light-outline-variant">
+          <a href="index.html" class="text-center rounded-full text-light-on-surface-variant hover:bg-light-surface-container py-1.5 font-label text-label-md">Home</a>
+          <a href="pricelist.html" aria-current="page" class="text-center rounded-full bg-light-primary-container text-light-on-primary-container py-1.5 font-label text-label-md">Pricelist</a>
+          <a href="contact.html" class="text-center rounded-full text-light-on-surface-variant hover:bg-light-surface-container py-1.5 font-label text-label-md">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="flex-1 py-section">
+      <div class="max-w-6xl mx-auto px-gutter-lg flex flex-col gap-gutter-xl">
+
+        <!-- Page Heading & Category Filters -->
+        <section class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-2">
+            <span class="inline-flex self-start items-center gap-1.5 rounded-full bg-light-secondary-container text-light-on-secondary-container px-3 py-1 font-label text-label-md" data-design-text-token="label-md">
+              Handmade Menu • IDR
+            </span>
+            <h1 class="font-display text-display-md-mobile md:text-display-md text-light-on-surface" data-design-text-token="display-md">
+              Pricelist &amp; Custom Menu
+            </h1>
+            <p class="font-body text-body-md text-light-on-surface-variant max-w-prose" data-design-text-token="body-md">
+              Tap any item’s order button to open WhatsApp with your selection ready.
+            </p>
+          </div>
+        </section>
+
+        <!-- Pricelist Table -->
+        <section>
+          <!-- COMPONENT: table-standard -->
+          <div data-component-id="table-standard" data-component-type="table" data-component-variant="standard" class="w-full overflow-x-auto rounded-lg border border-light-outline-variant bg-light-surface-container-low">
+            <table class="w-full text-left border-collapse">
+              <thead class="bg-light-primary-container text-light-on-primary-container">
+                <tr>
+                  <th scope="col" class="px-gutter-lg py-4 font-label text-label-md">
+                    <span data-design-text-token="label-md">Item</span>
+                  </th>
+                  <th scope="col" class="px-gutter-lg py-4 font-label text-label-md text-right">
+                    <span data-design-text-token="label-md">Price</span>
+                  </th>
+                  <th scope="col" class="px-gutter-lg py-4 font-label text-label-md text-right">
+                    <span data-design-text-token="label-md">Order</span>
+                  </th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-light-outline-variant">
+                <tr class="price-row hover:bg-light-surface-container transition-colors duration-state-change">
+                  <td class="px-gutter-lg py-4">
+                    <div class="flex flex-col">
+                      <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Tumbler Holder</span>
+                      <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Crochet holder made for your water bottle</span>
+                    </div>
+                  </td>
+                  <td class="px-gutter-lg py-4 font-mono text-mono-md text-light-on-surface text-right tabular-nums whitespace-nowrap" data-design-text-token="mono-md">IDR 75.000</td>
+                  <td class="px-gutter-lg py-4 text-right">
+                    <a href="https://wa.me/6285172320058?text=Hi%20Chick%20%26%20Yarn%21%20I%27d%20like%20to%20order%20a%20Tumbler%20Holder%20%28IDR%2075.000%29." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 rounded-full bg-light-primary text-light-on-primary px-4 py-1.5 font-label text-label-md hover:opacity-90">
+                      <span data-design-text-token="label-md">Order</span>
+                    </a>
+                  </td>
+                </tr>
+
+                <tr class="price-row hover:bg-light-surface-container transition-colors duration-state-change">
+                  <td class="px-gutter-lg py-4">
+                    <div class="flex flex-col">
+                      <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Ice Cup Sleeve</span>
+                      <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Crochet sleeve made for iced cups, like Starbucks</span>
+                    </div>
+                  </td>
+                  <td class="px-gutter-lg py-4 font-mono text-mono-md text-light-on-surface text-right tabular-nums whitespace-nowrap" data-design-text-token="mono-md">IDR 50.000</td>
+                  <td class="px-gutter-lg py-4 text-right">
+                    <a href="https://wa.me/6285172320058?text=Hi%20Chick%20%26%20Yarn%21%20I%27d%20like%20to%20order%20an%20Ice%20Cup%20Sleeve%20%28IDR%2050.000%29." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 rounded-full bg-light-primary text-light-on-primary px-4 py-1.5 font-label text-label-md hover:opacity-90">
+                      <span data-design-text-token="label-md">Order</span>
+                    </a>
+                  </td>
+                </tr>
+
+                <tr class="price-row hover:bg-light-surface-container transition-colors duration-state-change">
+                  <td class="px-gutter-lg py-4">
+                    <div class="flex flex-col">
+                      <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Mini Holder</span>
+                      <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Crochet holder for your vape, pod, or small things. Easy to hang anywhere</span>
+                    </div>
+                  </td>
+                  <td class="px-gutter-lg py-4 font-mono text-mono-md text-light-on-surface text-right tabular-nums whitespace-nowrap" data-design-text-token="mono-md">IDR 50.000 – 80.000</td>
+                  <td class="px-gutter-lg py-4 text-right">
+                    <a href="https://wa.me/6285172320058?text=Hi%20Chick%20%26%20Yarn%21%20I%27d%20like%20to%20order%20a%20Vape%20%2F%20Pod%20%2F%20Mini%20Holder%20%28IDR%2050.000-80.000%29." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 rounded-full bg-light-primary text-light-on-primary px-4 py-1.5 font-label text-label-md hover:opacity-90">
+                      <span data-design-text-token="label-md">Order</span>
+                    </a>
+                  </td>
+                </tr>
+
+                <tr class="price-row hover:bg-light-surface-container transition-colors duration-state-change">
+                  <td class="px-gutter-lg py-4">
+                    <div class="flex flex-col">
+                      <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Custom Order</span>
+                      <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Tell us what you have in mind</span>
+                    </div>
+                  </td>
+                  <td class="px-gutter-lg py-4 font-mono text-mono-md text-light-on-surface text-right tabular-nums whitespace-nowrap" data-design-text-token="mono-md">Ask for a quote</td>
+                  <td class="px-gutter-lg py-4 text-right">
+                    <a href="https://wa.me/6285172320058?text=Hi%20Chick%20%26%20Yarn%21%20I%27d%20like%20to%20ask%20about%20a%20custom%20order." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 rounded-full bg-light-primary text-light-on-primary px-4 py-1.5 font-label text-label-md hover:opacity-90">
+                      <span data-design-text-token="label-md">Ask</span>
+                    </a>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- Yarn & Bulk Info Cards -->
+        <section class="grid grid-cols-1 gap-gutter-lg items-stretch">
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full rounded-lg bg-light-surface-container-high border border-light-outline-variant p-gutter-lg flex flex-col justify-between gap-4">
+            <div class="flex flex-col gap-2">
+              <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Want something custom?</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                Tell us the item, size, and colors you have in mind and we’ll send you a quote on WhatsApp.
+              </p>
+            </div>
+            <footer>
+              <a href="https://wa.me/6285172320058?text=Hi%20Chick%20%26%20Yarn!%20I%27d%20like%20to%20ask%20about%20a%20custom%20or%20bulk%20order." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 rounded-full bg-light-primary text-light-on-primary px-gutter-lg py-3 font-label text-label-lg hover:opacity-90">
+                <span data-design-text-token="label-lg">Request Custom Quote</span>
+              </a>
+            </footer>
+          </article>
+        </section>
+
+      </div>
+    </main>
+
+    <!-- Shared Footer -->
+    <footer class="bg-light-surface-container border-t border-light-outline-variant py-gutter-xl">
+      <div class="max-w-6xl mx-auto px-gutter-lg flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+        <div class="flex flex-col gap-1">
+          <span class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Chick &amp; Yarn</span>
+          <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Creating patience, stitch by stitch • 100% Handmade Crochet Bali</p>
+        </div>
+        <div class="flex flex-wrap items-center gap-gutter-lg font-label text-label-md text-light-on-surface-variant">
+          <a href="index.html" class="hover:text-light-on-surface" data-design-text-token="label-md">Home</a>
+          <a href="pricelist.html" class="hover:text-light-on-surface" data-design-text-token="label-md">Pricelist</a>
+          <a href="contact.html" class="hover:text-light-on-surface" data-design-text-token="label-md">Contact Us</a>
+          <a href="https://instagram.com/chicknyarn" target="_blank" rel="noopener noreferrer" class="text-light-secondary hover:underline" data-design-text-token="label-md">@chicknyarn</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+
+</body></html>
